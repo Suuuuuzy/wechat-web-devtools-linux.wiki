@@ -15,7 +15,11 @@ in package.json, move
 --mixed-context
 to chromium-args
 
-no devtools, no rendering of page
+with v0.55, no devtools, no rendering of page
+<img width="1006" alt="Screenshot 2024-03-20 at 5 18 39 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/62f39e6c-cf9e-4883-83cc-c3a64e642771">
+
+
+<img width="787" alt="Screenshot 2024-03-20 at 5 19 44 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/92465f49-8828-49d2-a180-acac19aadd41">
 
 
 notice "Patching wechat-devtools package name"
@@ -29,6 +33,8 @@ notice "Patching wechat-devtools package name"
 
   notice "Patching wechat-devtools core.wxvpkg"
   "$root_dir/tools/fix-core.sh"
+
+
 
   notice "Rebuilding wechat-devtools node modules"
   nwjsConfig=`cat "$root_dir/conf/nwjs.json" | grep -m 1 -Eo "version\": \"[0-9]{1}\.[0-9]{2}\.[0-9]+"`
