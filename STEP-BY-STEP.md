@@ -33,6 +33,9 @@ might be helpful.
 Why is SetKey only defined in OS_MAC???
 and why it exists??
 
+<img width="789" alt="Screenshot 2024-03-21 at 3 52 39 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/77400e75-a2fc-42af-98d7-dd03db13be90">
+
+
 ## with purenwjs55
 aw, snap!
 
