@@ -28,6 +28,12 @@ no menu bar
 ## with purenwjs55
 aw, snap!
 
+<img width="800" alt="Screenshot 2024-03-20 at 9 33 51 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/9d1ff1a3-c250-4096-a64b-b32a1fbd047a">
+
+some other issues are related to node_module versions
+
+<img width="797" alt="Screenshot 2024-03-20 at 9 35 16 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/d618ca49-b5d6-4361-a282-176126f28369">
+
 
 notice "Patching wechat-devtools package name"
   "$root_dir/tools/fix-package-name.js"
