@@ -37,6 +37,8 @@ and why it exists??
 
 <img width="910" alt="Screenshot 2024-03-21 at 2 15 46 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/37036f1d-6a24-4323-a760-94fcd1500e09">
 
+rsync jianjianwjs into wechat
+
 ## with purenwjs55
 aw, snap!
 
