@@ -35,6 +35,7 @@ and why it exists??
 
 <img width="789" alt="Screenshot 2024-03-21 at 3 52 39 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/77400e75-a2fc-42af-98d7-dd03db13be90">
 
+<img width="910" alt="Screenshot 2024-03-21 at 2 15 46 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/37036f1d-6a24-4323-a760-94fcd1500e09">
 
 ## with purenwjs55
 aw, snap!
