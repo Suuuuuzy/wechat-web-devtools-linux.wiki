@@ -27,6 +27,8 @@ no menu bar
 
 ## with purenwjs55
 aw, snap!
+
+
 notice "Patching wechat-devtools package name"
   "$root_dir/tools/fix-package-name.js"
 
