@@ -25,6 +25,9 @@ no devtools, no rendering of page
 ## with jianjianwjs
 no menu bar
 
+https://github.com/msojocs/wechat-web-devtools-linux/wiki/4-%E4%BF%AE%E6%AD%A3%E7%95%8C%E9%9D%A2%E7%A9%BA%E7%99%BD
+might be helpful.
+
 ## with purenwjs55
 aw, snap!
 
