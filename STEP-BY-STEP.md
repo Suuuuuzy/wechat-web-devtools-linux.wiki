@@ -28,6 +28,9 @@ no menu bar
 https://github.com/msojocs/wechat-web-devtools-linux/wiki/4-%E4%BF%AE%E6%AD%A3%E7%95%8C%E9%9D%A2%E7%A9%BA%E7%99%BD
 might be helpful.
 
+<img width="790" alt="Screenshot 2024-03-21 at 2 18 07 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/0db125fc-7cf7-4ca0-94d4-d9ae9f64f8fd">
+
+
 ## with purenwjs55
 aw, snap!
 
