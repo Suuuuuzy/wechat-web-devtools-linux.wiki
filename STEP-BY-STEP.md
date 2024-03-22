@@ -39,6 +39,19 @@ and why it exists??
 
 rsync jianjianwjs into wechat
 
+```
+./tools/custo....
+```
+
+now can show the menu bar, but crashes after some time.
+
+<img width="764" alt="Screenshot 2024-03-21 at 9 19 27 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/98f54e38-6256-43d8-8f4b-aa16ba5781a6">
+
+taint tracking of IntoTwoByte not correctly implemented!
+
+
+
+
 ## with purenwjs55
 aw, snap!
 
