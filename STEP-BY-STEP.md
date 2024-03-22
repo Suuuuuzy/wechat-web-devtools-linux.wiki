@@ -49,10 +49,17 @@ now can show the menu bar, but crashes after some time.
 
 taint tracking of IntoTwoByte not correctly implemented!
 
+header issue?
+
+<img width="774" alt="Screenshot 2024-03-21 at 10 04 09 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/52836944-7934-4a8f-84bc-bb46c498de43">
+
+
 URL issue?
+
 <img width="766" alt="Screenshot 2024-03-21 at 9 41 03 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/e58086a3-b598-4024-8fc4-24eb71a1b71c">
 
 font issue?
+
 <img width="774" alt="Screenshot 2024-03-21 at 9 40 03 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/7cdf6bca-6a5a-4158-b618-8e9eb891a183">
 
 
