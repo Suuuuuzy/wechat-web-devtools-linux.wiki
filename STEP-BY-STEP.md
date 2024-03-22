@@ -69,6 +69,8 @@ https://github.com/msojocs/wechat-web-devtools-linux/wiki/4-%E4%BF%AE%E6%AD%A3%E
 
 <img width="937" alt="Screenshot 2024-03-21 at 10 08 13 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/ec420d6c-6464-467d-8ec9-baf9b1439144">
 
+devtools is not loaded properly
+
 ## with purenwjs55
 aw, snap!
 
