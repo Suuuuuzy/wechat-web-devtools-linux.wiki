@@ -40,7 +40,7 @@ and why it exists??
 rsync jianjianwjs into wechat
 
 ```
-./tools/custo....
+./tools/customize_nwjs
 ```
 
 now can show the menu bar, but crashes after some time.
