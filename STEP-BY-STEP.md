@@ -95,10 +95,10 @@ notice "Patching wechat-devtools package name"
 
 
 
-  notice "Rebuilding wechat-devtools node modules" \\
-  nwjsConfig=`cat "$root_dir/conf/nwjs.json" | grep -m 1 -Eo "version\": \"[0-9]{1}\.[0-9]{2}\.[0-9]+"` \\
-  nwjs_version="${nwjsConfig/version\": \"/}" \\
-  "$root_dir/tools/rebuild-node-modules.sh" "$nwjs_version" \\
+  notice "Rebuilding wechat-devtools node modules" \n
+  nwjsConfig=`cat "$root_dir/conf/nwjs.json" | grep -m 1 -Eo "version\": \"[0-9]{1}\.[0-9]{2}\.[0-9]+"` \n
+  nwjs_version="${nwjsConfig/version\": \"/}" \n
+  "$root_dir/tools/rebuild-node-modules.sh" "$nwjs_version" \n
 
 patchings
 notice "Patching wechat-devtools"
