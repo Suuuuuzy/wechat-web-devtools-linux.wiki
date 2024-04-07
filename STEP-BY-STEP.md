@@ -62,6 +62,7 @@ font issue?
 
 <img width="774" alt="Screenshot 2024-03-21 at 9 40 03 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/7cdf6bca-6a5a-4158-b618-8e9eb891a183">
 
+try to print out the URL of the font to see.
 
 something similar to this:
 
