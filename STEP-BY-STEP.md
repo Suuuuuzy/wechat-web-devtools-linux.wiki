@@ -90,8 +90,15 @@ target_cpu="x64"
 v8_capnp_include_dir="/media/dataj/Documents/capnproto-install-clang"
 
 
-===========
+can not backspace/enter in console
 
+
+<img width="1003" alt="Screenshot 2024-04-08 at 1 53 15 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/32f9ff7d-37c1-4fe2-be28-ed1553012025">
+<img width="983" alt="Screenshot 2024-04-08 at 1 53 01 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/9bae4c51-f575-4495-ae7b-88256f92fa30">
+<img width="1014" alt="Screenshot 2024-04-08 at 1 52 54 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/f7672c59-7954-4279-8644-659fc5d63cd7">
+
+
+===========
 
 notice "Patching wechat-devtools package name"
   "$root_dir/tools/fix-package-name.js"
