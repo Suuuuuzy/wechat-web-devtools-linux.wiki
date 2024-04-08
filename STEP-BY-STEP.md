@@ -15,9 +15,6 @@ in package.json, move
 --mixed-context
 to chromium-args
 
-## with v0.55
-works after fixing SetKey
-
 ## with jianjianwjs
 no menu bar
 
@@ -76,6 +73,10 @@ aw, snap!
 some other issues are related to node_module versions
 
 <img width="797" alt="Screenshot 2024-03-20 at 9 35 16 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/d618ca49-b5d6-4361-a282-176126f28369">
+
+works after fixing SetKey
+
+===========
 
 
 notice "Patching wechat-devtools package name"
