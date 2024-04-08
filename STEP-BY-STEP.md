@@ -76,6 +76,20 @@ some other issues are related to node_module versions
 
 works after fixing SetKey
 
+build args:
+is_component_ffmpeg=true
+is_component_build = true
+# v8_interpreted_regexp = true
+nwjs_sdk=true
+# Set this to 0 to disable symbols
+# symbol_level = 0
+enable_nacl = true
+# remove_webcore_debug_symbols = true
+is_debug = false
+target_cpu="x64"
+v8_capnp_include_dir="/media/dataj/Documents/capnproto-install-clang"
+
+
 ===========
 
 
