@@ -16,11 +16,7 @@ in package.json, move
 to chromium-args
 
 ## with v0.55
-no devtools, no rendering of page
-<img width="1006" alt="Screenshot 2024-03-20 at 5 18 39 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/62f39e6c-cf9e-4883-83cc-c3a64e642771">
-
-
-<img width="787" alt="Screenshot 2024-03-20 at 5 19 44 PM" src="https://github.com/Suuuuuzy/wechat-web-devtools-linux/assets/37547112/92465f49-8828-49d2-a180-acac19aadd41">
+works after fixing SetKey
 
 ## with jianjianwjs
 no menu bar
