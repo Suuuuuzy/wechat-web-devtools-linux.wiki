@@ -65,6 +65,19 @@ https://github.com/msojocs/wechat-web-devtools-linux/wiki/4-%E4%BF%AE%E6%AD%A3%E
 
 devtools is not loaded properly
 
+## with jianjianwjs nodebug
+works after we set args like this:
+
+```
+# Set build arguments here. See `gn help buildargs`.
+is_debug=false
+is_component_ffmpeg=true
+target_cpu="x64"
+v8_capnp_include_dir="/media/dataj/Documents/capnproto-install-clang"
+nwjs_sdk=true
+enable_nacl=true
+```
+
 ## with purenwjs55
 aw, snap!
 
